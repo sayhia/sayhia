@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" width="100%" alt="sayhia — 本地优先的独立软件工作室" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.zh-CN.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.zh-CN.svg" />
+  <img src="./assets/hero-dark.zh-CN.svg" width="100%" alt="sayhia — 本地优先的独立软件工作室" />
 </picture>
 
 <br/>
@@ -29,9 +29,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
-  <img src="./assets/pillars-dark.svg" width="100%" alt="本地优先 · 原生极速 · 克制零冗余" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.zh-CN.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.zh-CN.svg" />
+  <img src="./assets/pillars-dark.zh-CN.svg" width="100%" alt="本地优先 · 原生极速 · 克制零冗余" />
 </picture>
 
 </div>
