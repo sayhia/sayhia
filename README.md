@@ -55,7 +55,7 @@
         <a href="https://github.com/sayhia/agenda"><strong>Agenda Butler · 日程管家</strong></a>
         &nbsp;<a href="https://github.com/sayhia/agenda/releases/latest"><img src="https://img.shields.io/github/v/release/sayhia/agenda?style=flat-square&label=&color=0891B2" alt="Agenda release" align="absmiddle" /></a>
       </p>
-      <p>Local-first AI desktop calendar &amp; task manager with Smart NLP entry, conflict avoidance, Daily Briefing, Eisenhower matrix, and Bauhaus themes.</p>
+      <p>Local-first AI desktop calendar &amp; task manager with Smart NLP entry, an AI chat butler, conflict avoidance, Daily Briefing, Eisenhower matrix, and Bauhaus themes.</p>
       <p><code>Go</code> · <code>Wails v3</code> · <code>Vue 3</code> · <code>SQLite</code></p>
     </td>
   </tr>
@@ -65,7 +65,7 @@
         <a href="https://github.com/sayhia/wgit"><strong>wgit</strong></a>
         &nbsp;<a href="https://github.com/sayhia/wgit/releases/latest"><img src="https://img.shields.io/github/v/release/sayhia/wgit?style=flat-square&label=&color=059669" alt="wgit release" align="absmiddle" /></a>
       </p>
-      <p>Modern Git desktop workbench engineered for large monorepos — blobless clone, SVG multi-lane DAG history, branch governance, word-level diff &amp; code search.</p>
+      <p>Modern Git desktop workbench engineered for large monorepos — blobless clone, SVG multi-lane DAG history, hundreds-of-branches governance, word-level diff &amp; code search.</p>
       <p><code>Go</code> · <code>Wails v3</code> · <code>Vue 3</code> · <code>Tailwind v4</code></p>
     </td>
     <td width="50%" valign="top">

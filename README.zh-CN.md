@@ -47,7 +47,7 @@
         <a href="https://github.com/sayhia/klipra"><strong>Klipra</strong></a>
         &nbsp;<a href="https://github.com/sayhia/klipra/releases/latest"><img src="https://img.shields.io/github/v/release/sayhia/klipra?style=flat-square&label=&color=6366F1" alt="Klipra release" align="absmiddle" /></a>
       </p>
-      <p>面向 macOS 的原生 SwiftUI 剪贴板时间轴，支持三形态灵动岛刘海收纳架、本地 Apple Vision OCR 与直出式 <code>⌘V</code> 顺序粘贴队列。</p>
+      <p><em>为 macOS 提炼的剪贴板。</em>原生 SwiftUI 剪贴板时间轴，支持三形态灵动岛刘海收纳架、本地 Apple Vision OCR 与直出式 <code>⌘V</code> 顺序粘贴队列。</p>
       <p><code>SwiftUI</code> · <code>macOS 14+</code> · <code>Homebrew Cask</code></p>
     </td>
     <td width="50%" valign="top">
@@ -65,7 +65,7 @@
         <a href="https://github.com/sayhia/wgit"><strong>wgit</strong></a>
         &nbsp;<a href="https://github.com/sayhia/wgit/releases/latest"><img src="https://img.shields.io/github/v/release/sayhia/wgit?style=flat-square&label=&color=059669" alt="wgit release" align="absmiddle" /></a>
       </p>
-      <p>面向大型单体仓库（Monorepo）的现代化 Git 桌面工作台，支持 Blobless 克隆、SVG 多车道 DAG 图谱、百级分支治理与词级差异。</p>
+      <p>面向大型单体仓库（Monorepo）的现代化 Git 桌面工作台，支持 Blobless 克隆、SVG 多车道 DAG 图谱、百级分支治理、词级差异与代码搜索。</p>
       <p><code>Go</code> · <code>Wails v3</code> · <code>Vue 3</code> · <code>Tailwind v4</code></p>
     </td>
     <td width="50%" valign="top">
