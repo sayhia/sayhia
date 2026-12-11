@@ -109,8 +109,6 @@
     <rect x="12" y="10" width="20" height="20" rx="6" fill="url(#mark-grad-l)"/>
     <text x="44" y="24.5" class="sans" font-size="13.5" font-weight="650" fill="#0F172A">Klipra</text>
     <text x="110" y="24.5" class="sans" font-size="12" fill="#475569">灵动岛收纳 · 粘贴队列</text>
-    <rect x="316" y="10" width="50" height="20" rx="6" fill="#EEF2FF"/>
-    <text x="341" y="23.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#4F46E5">v2.2</text>
   </g>
 
   <!-- Row 2: Agenda Butler -->
@@ -120,8 +118,6 @@
     <circle cx="22" cy="20" r="4" fill="#0891B2"/>
     <text x="44" y="24.5" class="sans" font-size="13.5" font-weight="650" fill="#0F172A">Agenda</text>
     <text x="110" y="24.5" class="sans" font-size="12" fill="#475569">本地 AI 桌面日程</text>
-    <rect x="316" y="10" width="50" height="20" rx="6" fill="#ECFEFF"/>
-    <text x="341" y="23.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0E7490">v1.9</text>
   </g>
 
   <!-- Row 3: wgit -->
@@ -131,8 +127,6 @@
     <circle cx="22" cy="20" r="4" fill="#059669"/>
     <text x="44" y="24.5" class="sans" font-size="13.5" font-weight="650" fill="#0F172A">wgit</text>
     <text x="110" y="24.5" class="sans" font-size="12" fill="#475569">大仓库 Git 工作台</text>
-    <rect x="316" y="10" width="50" height="20" rx="6" fill="#ECFDF5"/>
-    <text x="341" y="23.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#047857">v1.1</text>
   </g>
 
   <!-- Row 4: Footer status strip inside window -->
